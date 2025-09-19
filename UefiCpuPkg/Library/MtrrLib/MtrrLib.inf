@@ -24,6 +24,8 @@
 
 [Sources]
   MtrrLib.c
+  DetectCcNull.c
+  DetectCc.h
 
 [Packages]
   MdePkg/MdePkg.dec
